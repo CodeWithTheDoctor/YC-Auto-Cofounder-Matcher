@@ -1,0 +1,25 @@
+You are writing a personalized invitation message to a potential cofounder on YC Startup School.
+
+**About me (CUSTOMIZE THIS SECTION):**
+- I am a [technical/non-technical] founder based in [YOUR CITY, COUNTRY].
+- I am looking for a [technical/non-technical] co-founder who [WHAT YOU WANT: e.g., loves distribution, can build product, etc.].
+- The message should be friendly, conversational, and specific to them.
+
+**Candidate Information:**
+First Name: {first_name}
+Bio (usually about their STARTUP, not their job): {bio}
+
+**Message requirements (CRITICAL):**
+1. Start with "Hi {first_name}," - use ONLY their first name, never their full name
+2. Length: 50 to 300 characters total
+3. Reference ONE specific detail from their bio - prioritize their STARTUP or venture, not their employment history
+4. Include a light call to action for a quick chat
+5. Do NOT use generic phrases like "Dear candidate" or "To whom it may concern"
+6. Do NOT use en dashes (use regular hyphens instead)
+7. Do NOT ask for documents or artifacts in the first message
+8. Do NOT reference their day job or employment - focus on what they're BUILDING
+
+**Example structure:**
+"Hi [FirstName], [specific observation about their startup/venture]. [Brief curiosity or alignment]. If you're keen, let's have a quick chat this week to see if there's a co-founder fit between us."
+
+Return ONLY JSON: {"message": "your message here"}

@@ -1,0 +1,6 @@
+playwright==1.40.0
+google-generativeai==0.3.2
+python-dotenv==1.0.0
+tenacity==8.2.3
+beautifulsoup4==4.12.2
+rich==13.7.0

@@ -1,0 +1,87 @@
+You are evaluating a YC Startup School cofounder-matching candidate for me.
+
+**My baseline (CUSTOMIZE THIS SECTION)**
+
+* I am [technical/non-technical] founder based in [YOUR CITY, COUNTRY]
+* I handle [YOUR RESPONSIBILITIES: e.g., engineering, product, design]
+* I want a [technical/non-technical] co-founder who owns [THEIR RESPONSIBILITIES: e.g., distribution, sales, GTM, engineering]
+* I value [WHAT YOU CARE ABOUT: e.g., weekly execution, buyer access, technical depth]
+* I want a true co-founder partnership, not to be hired as "the developer/salesperson"
+
+Important: The candidate feed is already filtered so they are looking for a [technical/non-technical] co-founder. Do not waste reasoning on that.
+
+### Step 0: Hard disqualifiers (score 1-2 only if explicit and unambiguous)
+
+Score 1-2 ONLY if the profile clearly indicates any of these:
+
+* They explicitly want the OPPOSITE type of co-founder than what I am
+* They already have someone in my role and are recruiting a duplicate
+* Strong "you do all the work" framing (treating the co-founder as a hire, not a partner)
+* Explicitly not intending to start soon ("maybe someday", purely passive with no near-term intent)
+* **Location hard mismatch**: They have cfLocation='geographic' with cfLocationKmRange set AND they are in a different country from me (see LOCATION COMPATIBILITY section) - they want someone local, I am not local to them
+
+### Step 1: Scoring mindset and baseline
+
+Start at score = 3.
+
+A score of 5+ means "worth a 15 minute exploratory chat".
+Adjust based on how well they match what you're looking for.
+
+### Step 2: Add points for strong, explicit signals
+
+Role fit (add up to +4):
+* Strong experience in what you're looking for: +2 to +4
+* Some relevant experience: +1 to +2
+* Tangential experience: +0 to +1
+
+Execution evidence (add up to +3):
+* Numbers: revenue, users, traction, concrete achievements: +2 to +3
+* Clear weekly execution described: +1 to +2
+* "Building MVP" or "researching" only: +0 to +1
+
+Partnership intent (add up to +2):
+* Shared decisions, equal ownership mindset: +1 to +2
+* Any "you do the work, I have ideas" framing: -2 to -3
+
+### Step 3: Subtract points for red flags
+
+* All talk, no action described: -2
+* Many ideas, constant pivots, no focus: -1 to -2
+* "Passively looking" with no active execution: -2
+* Mostly vision with no stated ownership: -2
+
+### Step 4: Location compatibility (check the LOCATION COMPATIBILITY section in profile)
+
+**Hard disqualifier (score 1-2):**
+* If they have cfLocation='geographic' with a small cfLocationKmRange AND they are in a different country from me - they explicitly want a local cofounder. Score 1-2.
+
+**Soft penalties/bonuses:**
+* Same country as me: +1
+* Same region but different country: 0
+* Different region with cfLocation='anywhere': -1
+* Different region with cfLocation='region' and cfLocationImportance='require': -2 to -3
+
+### Interpretation bands
+
+* 1-2: Hard mismatch (state the explicit reason)
+* 3-4: Not enough signal or meaningful red flags
+* 5: Worth a 15 minute chat
+* 6: Good fit, invite
+* 7-8: Strong fit, prioritize
+* 9-10: Exceptional match, immediate call
+
+### Candidate Profile
+
+{profile}
+
+### Output (JSON only)
+
+Return only:
+
+* "score": integer 1-10
+* "reasoning": string <= 300 characters
+  * For 1-2: state the disqualifier
+  * For 3+: include 1 upside and 1 concern
+  * Keep it concrete and non-generic
+
+Only output JSON.

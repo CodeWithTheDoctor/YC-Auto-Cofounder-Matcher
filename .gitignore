@@ -1,0 +1,11 @@
+storage_state.json
+logs/
+.env
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# User's personal prompts (they should customize the .example files)
+prompts/evaluation.txt
+prompts/invitation.txt
